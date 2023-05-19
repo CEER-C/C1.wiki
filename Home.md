@@ -7,4 +7,5 @@
 |--|------|-----|-------|--------|------|
 |1|Soumya Patil|Computer Science|Dancing,Reading books|Bailhongal|<img src="https://user-images.githubusercontent.com/131231382/236860706-0e531601-c459-4c58-9a0a-0837c0702914.jpg" width='180' height='200'>|
 |2|Aksheta Patel|Electronics and communication|Travelling, Writing poems|Jamkhandi||
+|3|Vinod Nalavade|Computer Science|Playing Badminton|Munavalli|<img scr="https://github.com/CEER-C/C1/blob/main/DSC_0199.JPG" width='200' height='200'>|
  
