@@ -7,6 +7,6 @@
 |--|------|-----|-------|--------|------|--|
 |1.|Soumya Patil|CS|02FE22BCS149|Dancing,Reading books|Bailhongal|<img src="https://user-images.githubusercontent.com/131231382/236860706-0e531601-c459-4c58-9a0a-0837c0702914.jpg" width='80' height='100'>|
 |2.|Aksheta Patel|EC|02FE22BEC005|Travelling, Writing poems|Jamkhandi||
-|3.|Vinod Nalavade|CS|02FE22BCS174|Playing Badminton|Munavalli|<img src="https://github.com/CEER-C/C1/blob/main/InShot_20220906_234743443%20-%20Copy.jpg" width='80' height='100'>|
+|3.|Vinod Nalavade|CS|02FE22BCS174|Playing,Travelling|Munavalli|<img src="https://github.com/CEER-C/C1/blob/main/InShot_20220906_234743443%20-%20Copy.jpg" width='80' height='100'>|
 |4.|Snehit Kamatgekar|EC|02FE22BEC104|||
  
