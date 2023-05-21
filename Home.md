@@ -9,4 +9,6 @@
 |2.|Aksheta Patel|EC|02FE22BEC005|Travelling, Writing poems|Jamkhandi||
 |3.|Vinod Nalavade|CS|02FE22BCS174|Playing,Travelling|Munavalli|<img src="https://github.com/CEER-C/C1/blob/main/InShot_20220906_234743443%20-%20Copy.jpg" width='80' height='100'>|
 |4.|Snehit Kamatgekar|EC|02FE22BEC104|||
+![IMG-20230521-WA0034](https://github.com/CEER-C/C1/assets/131940084/24474f39-c8a6-4464-b31c-f53cf05ad38d)
+
  
