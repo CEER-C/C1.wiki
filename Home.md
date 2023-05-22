@@ -1,8 +1,9 @@
-## **Welcome to the group C1**
+## **Welcome to C1 wiki**
 
-**PICK AND PLACE ROBOT**
+***PICK AND PLACE ROBOT***
 
-**MENTOR: Prof. R N CHIKKANAGOUDER**
+
+_MENTOR : Prof. R N Chikkanagouder_
 |SL. No.|NAME|BRANCH|SRN|HOBBIES|RESIDENCE|PHOTO|
 |--|------|-----|-------|--------|------|--|
 |1.|Soumya Patil|CS|02FE22BCS149|Dancing,Reading books|Bailhongal|<img src="https://user-images.githubusercontent.com/131231382/236860706-0e531601-c459-4c58-9a0a-0837c0702914.jpg" width='80' height='100'>|
